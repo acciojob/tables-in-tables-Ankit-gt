@@ -1,2 +1,19 @@
 
 /* Your CSS Code here. */
+table{
+	border:1px solid black
+}
+
+colspan{
+	colspan:2
+}
+tr{
+	border:1px solid black;
+	text-align:center;
+}
+.heading , .data{
+	border:1px solid black
+}
+ul{
+	border:1px solid black
+}

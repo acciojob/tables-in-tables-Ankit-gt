@@ -1,14 +1,91 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Table</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
     <table style="width: 100%; height: 100%">
-      <!-- Your code here -->
+        <tr>
+            <td>
+                <table  style="width: 100%; height: 100%">
+                    <thead class="t-title">
+                        <tr>
+                            <th colspan="2" class="heading">Nested Table 2</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="data"><b>Column 1</b></td>
+                            <td class="data"><b>Column 2</b></td>
+                        </tr>
+                        <tr>
+                            <td class="data">abc</td>
+                            <td class="data">def</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+
+            <td>
+                <table  style="width: 100%; height: 100%">
+                    <thead class="t-title">
+                        <tr>
+                            <th   class="heading">Nested Table 1</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td >
+                                <ul>
+                                    <li>List item</li>
+                                    <li>List item</li>
+                                    <li>List item</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <table  style="width: 100%; height: 100%">
+                    <thead class="t-title">
+                        <tr>
+                            <th colspan="2"  class="heading">Nested Table 3</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="data"><a href="#">Nested Table</a></td>
+                            <td class="data">Demo Continued</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+
+            <td>
+                <table  style="width: 100%; height: 100%">
+                    <thead class="heading">
+                        <tr>
+                            <th>Nested Table 4</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="background-color:black; color:white"  class="data">HTML</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
     </table>
-  </body>
+
+</body>
 </html>
